@@ -1,0 +1,107 @@
+[
+    {
+        "id": "001",
+        "category": "basic_detection",
+        "image_path": "datasets/dota128/images/train/P0008__682__461___553.jpg",
+        "question": "How many objects are detected in this image? Return only the integer count.",
+        "expected": {
+            "required_tools": ["detect_objects"],
+            "answer": 13
+        }
+    },
+    {
+        "id": "002",
+        "category": "multi_step",
+        "image_path": "datasets/dota128/images/train/P0008__682__461___553.jpg",
+        "question": "Detect the objects in this image and report the class of the first detection. Return only the class name.",
+        "expected": {
+            "required_tools": [
+                "detect_objects",
+                "inspect_object"
+                ],
+            "answer": "large vehicle"
+        }
+    },
+    {
+        "id": "003",
+        "category": "numerical_reasoning",
+        "image_path": "datasets/dota128/images/train/P0008__682__461___553.jpg",
+        "question": "Among the first five detections, how many have a confidence score strictly greater than 0.83? Return only the integer count.",
+        "expected": {
+            "required_tools": [
+                "detect_objects",
+                "slice_objects",
+                "filter_objects_by_confidence"
+            ],
+            "answer": 3
+        }
+    },
+    {
+        "id": "004",
+        "category": "metadata_retrieval",
+        "image_path": "datasets/dota128/images/train/P0008__682__461___553.jpg",
+        "question": "How many distinct object classes does the detection model support? Return only the integer count.",
+        "expected": {
+            "required_tools": [
+                "detect_objects",
+                "get_metadata"
+            ],
+            "answer": 15
+        }
+    },
+    {
+        "id": "005",
+        "category": "class_filtering",
+        "image_path": "datasets/dota128/images/train/P0008__682__461___553.jpg",
+        "question": "How many large vehicles are detected in this image? Return only the integer count.",
+        "expected": {
+            "required_tools": [
+                "detect_objects",
+                "filter_objects_by_class"
+            ],
+            "answer": 11
+        }
+    },
+    {
+        "id": "006",
+        "category": "compound_filtering",
+        "image_path": "datasets/dota128/images/train/P0008__682__461___553.jpg",
+        "question": "How many large vehicles are detected with a confidence score greater than 0.8? Return only the integer count.",
+        "expected": {
+            "required_tools": [
+                "detect_objects",
+                "filter_objects_by_class",
+                "filter_objects_by_confidence"
+            ],
+            "answer": 9
+        }
+    },
+    {
+        "id": "007",
+        "category": "empty_result_handling",
+        "image_path": "datasets/dota128/images/train/P0008__682__461___553.jpg",
+        "question": "How many airplanes are detected with a confidence score greater than 0.8? Return only the integer count.",
+        "expected": {
+            "required_tools": [
+                "detect_objects",
+                "filter_objects_by_class",
+                "filter_objects_by_confidence"
+            ],
+            "answer": 0
+        }
+    },
+    {
+        "id": "008",
+        "category": "paraphrase_robustness",
+        "image_path": "datasets/dota128/images/train/P0008__682__461___553.jpg",
+        "question": "Of the five highest-confidence detections, how many exceed 83% confidence? Return only the integer count.",
+        "expected": {
+            "required_tools": [
+                "detect_objects",
+                "slice_objects",
+                "filter_objects_by_confidence"
+            ],
+            "answer": 3
+        }
+    }
+]

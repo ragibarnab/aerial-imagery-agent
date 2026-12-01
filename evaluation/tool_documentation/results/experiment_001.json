@@ -1,0 +1,274 @@
+{
+    "003": [
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_c30df92cdf6a",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_c30df92cdf6a', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13396,
+            "output_tokens": 401,
+            "total_tokens": 13797,
+            "latency_seconds": 8.811086116125807
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_fd8e6bcec994",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_fd8e6bcec994', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13345,
+            "output_tokens": 395,
+            "total_tokens": 13740,
+            "latency_seconds": 5.17882119002752
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_745bb701563f",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_745bb701563f', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13350,
+            "output_tokens": 393,
+            "total_tokens": 13743,
+            "latency_seconds": 5.200740244006738
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_fd9214116e50",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_fd9214116e50', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13356,
+            "output_tokens": 395,
+            "total_tokens": 13751,
+            "latency_seconds": 5.2446104399859905
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_bdad8e4be00b",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_bdad8e4be00b', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13356,
+            "output_tokens": 397,
+            "total_tokens": 13753,
+            "latency_seconds": 5.108401810051873
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_edf052b2da3b",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_edf052b2da3b', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13365,
+            "output_tokens": 398,
+            "total_tokens": 13763,
+            "latency_seconds": 5.460015206830576
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_bd7214e5c8ed",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_bd7214e5c8ed', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13366,
+            "output_tokens": 398,
+            "total_tokens": 13764,
+            "latency_seconds": 5.266628899844363
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_686af8f4705b",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_686af8f4705b', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13375,
+            "output_tokens": 398,
+            "total_tokens": 13773,
+            "latency_seconds": 5.186436186078936
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_04cbfcc38f8a",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_04cbfcc38f8a', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13354,
+            "output_tokens": 397,
+            "total_tokens": 13751,
+            "latency_seconds": 5.088565102079883
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_confidence",
+                    "arguments": {
+                        "key": "obj_b4b046acbb39",
+                        "threshold": 0.83,
+                        "comparison": "&gt;"
+                    },
+                    "error": "Error invoking tool 'filter_objects_by_confidence' with kwargs {'key': 'obj_b4b046acbb39', 'threshold': 0.83, 'comparison': '&gt;'} with error:\n comparison: Input should be '>', '>=', '<', '<=', '==' or '!='\n Please fix the error and try again."
+                }
+            ],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 5,
+            "input_tokens": 13384,
+            "output_tokens": 399,
+            "total_tokens": 13783,
+            "latency_seconds": 5.206774821970612
+        }
+    ]
+}

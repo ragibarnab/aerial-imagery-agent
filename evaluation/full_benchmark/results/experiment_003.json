@@ -1,0 +1,841 @@
+{
+    "001": [
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 1,
+            "successful_tool_calls": 1,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 13,
+            "actual_answer": "13",
+            "llm_call_count": 2,
+            "input_tokens": 5011,
+            "output_tokens": 80,
+            "total_tokens": 5091,
+            "latency_seconds": 4.623661309015006
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 1,
+            "successful_tool_calls": 1,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 13,
+            "actual_answer": "13",
+            "llm_call_count": 2,
+            "input_tokens": 5011,
+            "output_tokens": 80,
+            "total_tokens": 5091,
+            "latency_seconds": 1.4527428129222244
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 1,
+            "successful_tool_calls": 1,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 13,
+            "actual_answer": "13",
+            "llm_call_count": 2,
+            "input_tokens": 5009,
+            "output_tokens": 80,
+            "total_tokens": 5089,
+            "latency_seconds": 1.5138219508808106
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 1,
+            "successful_tool_calls": 1,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 13,
+            "actual_answer": "13",
+            "llm_call_count": 2,
+            "input_tokens": 5011,
+            "output_tokens": 80,
+            "total_tokens": 5091,
+            "latency_seconds": 1.5740168280899525
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 1,
+            "successful_tool_calls": 1,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 13,
+            "actual_answer": "13",
+            "llm_call_count": 2,
+            "input_tokens": 5011,
+            "output_tokens": 80,
+            "total_tokens": 5091,
+            "latency_seconds": 1.4296742880251259
+        }
+    ],
+    "002": [
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": "large vehicle",
+            "actual_answer": "large vehicle",
+            "llm_call_count": 3,
+            "input_tokens": 7836,
+            "output_tokens": 159,
+            "total_tokens": 7995,
+            "latency_seconds": 2.4472982278093696
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": "large vehicle",
+            "actual_answer": "large vehicle",
+            "llm_call_count": 3,
+            "input_tokens": 7836,
+            "output_tokens": 159,
+            "total_tokens": 7995,
+            "latency_seconds": 2.427001853939146
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": "large vehicle",
+            "actual_answer": "large vehicle",
+            "llm_call_count": 3,
+            "input_tokens": 7836,
+            "output_tokens": 159,
+            "total_tokens": 7995,
+            "latency_seconds": 2.490913250017911
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": "large vehicle",
+            "actual_answer": "large vehicle",
+            "llm_call_count": 3,
+            "input_tokens": 7836,
+            "output_tokens": 159,
+            "total_tokens": 7995,
+            "latency_seconds": 2.4402681910432875
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": "large vehicle",
+            "actual_answer": "large vehicle",
+            "llm_call_count": 3,
+            "input_tokens": 7828,
+            "output_tokens": 157,
+            "total_tokens": 7985,
+            "latency_seconds": 2.4593572430312634
+        }
+    ],
+    "003": [
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10727,
+            "output_tokens": 295,
+            "total_tokens": 11022,
+            "latency_seconds": 8.057632212061435
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10739,
+            "output_tokens": 297,
+            "total_tokens": 11036,
+            "latency_seconds": 6.375534379156306
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10709,
+            "output_tokens": 292,
+            "total_tokens": 11001,
+            "latency_seconds": 6.293343944940716
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10748,
+            "output_tokens": 299,
+            "total_tokens": 11047,
+            "latency_seconds": 6.593188785016537
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10730,
+            "output_tokens": 295,
+            "total_tokens": 11025,
+            "latency_seconds": 6.301110684871674
+        }
+    ],
+    "004": [
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 15,
+            "actual_answer": "15",
+            "llm_call_count": 3,
+            "input_tokens": 8044,
+            "output_tokens": 142,
+            "total_tokens": 8186,
+            "latency_seconds": 4.952886095969006
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 15,
+            "actual_answer": "15",
+            "llm_call_count": 3,
+            "input_tokens": 8040,
+            "output_tokens": 141,
+            "total_tokens": 8181,
+            "latency_seconds": 4.062698287889361
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 15,
+            "actual_answer": "15",
+            "llm_call_count": 3,
+            "input_tokens": 8040,
+            "output_tokens": 141,
+            "total_tokens": 8181,
+            "latency_seconds": 4.948397414991632
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 15,
+            "actual_answer": "15",
+            "llm_call_count": 3,
+            "input_tokens": 8040,
+            "output_tokens": 141,
+            "total_tokens": 8181,
+            "latency_seconds": 5.168348744045943
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 2,
+            "successful_tool_calls": 2,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 15,
+            "actual_answer": "15",
+            "llm_call_count": 3,
+            "input_tokens": 8040,
+            "output_tokens": 141,
+            "total_tokens": 8181,
+            "latency_seconds": 3.7664969039615244
+        }
+    ],
+    "005": [
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_a5d6394e350c",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 11,
+            "actual_answer": "11",
+            "llm_call_count": 5,
+            "input_tokens": 14131,
+            "output_tokens": 319,
+            "total_tokens": 14450,
+            "latency_seconds": 8.554689197102562
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_fd1e534f99f8",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 11,
+            "actual_answer": "11",
+            "llm_call_count": 5,
+            "input_tokens": 14130,
+            "output_tokens": 319,
+            "total_tokens": 14449,
+            "latency_seconds": 7.3038951167836785
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_f9972dac79f5",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 11,
+            "actual_answer": "11",
+            "llm_call_count": 5,
+            "input_tokens": 14129,
+            "output_tokens": 319,
+            "total_tokens": 14448,
+            "latency_seconds": 9.668306777952239
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_45c241f8d966",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 11,
+            "actual_answer": "11",
+            "llm_call_count": 5,
+            "input_tokens": 14116,
+            "output_tokens": 316,
+            "total_tokens": 14432,
+            "latency_seconds": 9.30733142606914
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_ca66c5e050aa",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 11,
+            "actual_answer": "11",
+            "llm_call_count": 5,
+            "input_tokens": 14117,
+            "output_tokens": 316,
+            "total_tokens": 14433,
+            "latency_seconds": 7.390070906141773
+        }
+    ],
+    "006": [
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 5,
+            "successful_tool_calls": 4,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.8,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_d38a8911b2b7",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 9,
+            "actual_answer": "9",
+            "llm_call_count": 6,
+            "input_tokens": 17978,
+            "output_tokens": 514,
+            "total_tokens": 18492,
+            "latency_seconds": 7.900373290991411
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 5,
+            "successful_tool_calls": 4,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.8,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_0b0b51112baf",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 9,
+            "actual_answer": "9",
+            "llm_call_count": 6,
+            "input_tokens": 17950,
+            "output_tokens": 508,
+            "total_tokens": 18458,
+            "latency_seconds": 7.77095010317862
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 5,
+            "successful_tool_calls": 4,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.8,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_ebd7e4e63c6d",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 9,
+            "actual_answer": "9",
+            "llm_call_count": 6,
+            "input_tokens": 17959,
+            "output_tokens": 504,
+            "total_tokens": 18463,
+            "latency_seconds": 7.478010774124414
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 5,
+            "successful_tool_calls": 4,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.8,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_a20f9264088d",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 9,
+            "actual_answer": "9",
+            "llm_call_count": 6,
+            "input_tokens": 17901,
+            "output_tokens": 494,
+            "total_tokens": 18395,
+            "latency_seconds": 7.459417355014011
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 5,
+            "successful_tool_calls": 4,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.8,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_60f4496f6645",
+                        "class_names": [
+                            "large-vehicle"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['large-vehicle']\"}"
+                }
+            ],
+            "expected_answer": 9,
+            "actual_answer": "9",
+            "llm_call_count": 6,
+            "input_tokens": 17904,
+            "output_tokens": 495,
+            "total_tokens": 18399,
+            "latency_seconds": 7.420763269066811
+        }
+    ],
+    "007": [
+        {
+            "tool_success": false,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 5,
+            "successful_tool_calls": 5,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 0,
+            "actual_answer": "0",
+            "llm_call_count": 6,
+            "input_tokens": 19223,
+            "output_tokens": 443,
+            "total_tokens": 19666,
+            "latency_seconds": 6.880842637037858
+        },
+        {
+            "tool_success": false,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_f9c603bff569",
+                        "class_names": [
+                            "airplane"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['airplane']\"}"
+                }
+            ],
+            "expected_answer": 0,
+            "actual_answer": "0",
+            "llm_call_count": 5,
+            "input_tokens": 14236,
+            "output_tokens": 355,
+            "total_tokens": 14591,
+            "latency_seconds": 5.484520540107042
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 5,
+            "successful_tool_calls": 4,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.8,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_da9824105fe8",
+                        "class_names": [
+                            "airplane"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['airplane']\"}"
+                }
+            ],
+            "expected_answer": 0,
+            "actual_answer": "0",
+            "llm_call_count": 6,
+            "input_tokens": 17695,
+            "output_tokens": 450,
+            "total_tokens": 18145,
+            "latency_seconds": 6.7154947109520435
+        },
+        {
+            "tool_success": false,
+            "answer_success": false,
+            "format_success": false,
+            "tool_call_count": 5,
+            "successful_tool_calls": 5,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 0,
+            "actual_answer": "No airplanes (\"plane\" class) were detected in this image at all \u2014 the detections consist entirely of large vehicles and small vehicles. Therefore, the count of airplanes with confidence greater than 0.8 is:\n\n0",
+            "llm_call_count": 6,
+            "input_tokens": 19221,
+            "output_tokens": 492,
+            "total_tokens": 19713,
+            "latency_seconds": 8.433718916028738
+        },
+        {
+            "tool_success": false,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 4,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 1,
+            "tool_call_success_rate": 0.75,
+            "tool_failures": [
+                {
+                    "tool": "filter_objects_by_class",
+                    "arguments": {
+                        "key": "obj_a6177501b053",
+                        "class_names": [
+                            "airplane"
+                        ]
+                    },
+                    "error": "{\"error\": \"Unknown classes: ['airplane']\"}"
+                }
+            ],
+            "expected_answer": 0,
+            "actual_answer": "0",
+            "llm_call_count": 5,
+            "input_tokens": 14226,
+            "output_tokens": 354,
+            "total_tokens": 14580,
+            "latency_seconds": 5.610888285096735
+        }
+    ],
+    "008": [
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10718,
+            "output_tokens": 297,
+            "total_tokens": 11015,
+            "latency_seconds": 4.149333696812391
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10710,
+            "output_tokens": 295,
+            "total_tokens": 11005,
+            "latency_seconds": 4.098855591844767
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10710,
+            "output_tokens": 296,
+            "total_tokens": 11006,
+            "latency_seconds": 4.119261137908325
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10709,
+            "output_tokens": 295,
+            "total_tokens": 11004,
+            "latency_seconds": 4.147773102158681
+        },
+        {
+            "tool_success": true,
+            "answer_success": true,
+            "format_success": true,
+            "tool_call_count": 3,
+            "successful_tool_calls": 3,
+            "failed_tool_calls": 0,
+            "tool_call_success_rate": 1.0,
+            "tool_failures": [],
+            "expected_answer": 3,
+            "actual_answer": "3",
+            "llm_call_count": 4,
+            "input_tokens": 10697,
+            "output_tokens": 294,
+            "total_tokens": 10991,
+            "latency_seconds": 4.018648858880624
+        }
+    ]
+}
